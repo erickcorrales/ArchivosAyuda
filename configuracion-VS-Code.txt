@@ -1,0 +1,12 @@
+Activar las sugerencias rapidas
+ - Abrir las configuraciones Ctrl + ,
+ - Buscar quick suggestions
+ - La opcion 'other' este configurada en 'on'
+
+ 		"editor.quickSuggestions": {
+		  "other": "on",
+		  "comments": "off",
+		  "strings": "off"
+		},
+		"editor.suggestOnTriggerCharacters": true
+
